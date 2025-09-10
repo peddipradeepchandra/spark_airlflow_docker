@@ -1,0 +1,10 @@
+{"timestamp":"2025-09-10T06:45:58.038820","level":"info","event":"DAG bundles loaded: dags-folder","logger":"airflow.dag_processing.bundles.manager.DagBundlesManager"}
+{"timestamp":"2025-09-10T06:45:58.039258","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/daily_linkedin_job.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-09-10T06:45:59.405707Z","level":"error","event":"Setting default log level to \"WARN\".","chan":"stderr","logger":"task"}
+{"timestamp":"2025-09-10T06:45:59.408783Z","level":"error","event":"To adjust logging level use sc.setLogLevel(newLevel). For SparkR, use setLogLevel(newLevel).","chan":"stderr","logger":"task"}
+{"timestamp":"2025-09-10T06:45:59.588966Z","level":"error","event":"25/09/10 06:45:59 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable","chan":"stderr","logger":"task"}
+{"timestamp":"2025-09-10T06:46:08.178433Z","level":"info","event":"Dummy CSV written to: /opt/airflow/datsets/dummy_datasets/dummy_job_postings.csv","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-10T06:46:09.041321Z","level":"info","event":"Dummy CSV written to: /opt/airflow/datsets/dummy_datasets/dummy_job_skills.csv","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-10T06:46:10.188206Z","level":"info","event":"Dummy CSV written to: /opt/airflow/datsets/dummy_datasets/dummy_job_summary.csv","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-10T06:46:11.173566","level":"info","event":"Done. Returned value was: None","logger":"airflow.task.operators.airflow.providers.standard.operators.python.PythonOperator"}
+{"timestamp":"2025-09-10T06:46:11.541630Z","level":"error","event":"\r[Stage 1:>                                                        (0 + 12) / 12]","chan":"stderr","logger":"task"}

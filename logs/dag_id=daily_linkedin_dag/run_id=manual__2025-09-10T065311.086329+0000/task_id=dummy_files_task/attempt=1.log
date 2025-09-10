@@ -1,0 +1,35 @@
+{"timestamp":"2025-09-10T06:53:12.758220","level":"info","event":"DAG bundles loaded: dags-folder","logger":"airflow.dag_processing.bundles.manager.DagBundlesManager"}
+{"timestamp":"2025-09-10T06:53:12.758719","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/daily_linkedin_job.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-09-10T06:53:14.367287Z","level":"error","event":"Setting default log level to \"WARN\".","chan":"stderr","logger":"task"}
+{"timestamp":"2025-09-10T06:53:14.368721Z","level":"error","event":"To adjust logging level use sc.setLogLevel(newLevel). For SparkR, use setLogLevel(newLevel).","chan":"stderr","logger":"task"}
+{"timestamp":"2025-09-10T06:53:14.527837Z","level":"error","event":"25/09/10 06:53:14 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable","chan":"stderr","logger":"task"}
+{"timestamp":"2025-09-10T06:53:19.179321Z","level":"info","event":"root","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-10T06:53:19.180322Z","level":"info","event":" |-- job_link: string (nullable = true)","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-10T06:53:19.181110Z","level":"info","event":" |-- last_processed_time: string (nullable = true)","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-10T06:53:19.181858Z","level":"info","event":" |-- last_status: string (nullable = true)","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-10T06:53:19.182546Z","level":"info","event":" |-- got_summary: string (nullable = true)","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-10T06:53:19.183239Z","level":"info","event":" |-- got_ner: string (nullable = true)","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-10T06:53:19.183964Z","level":"info","event":" |-- is_being_worked: string (nullable = true)","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-10T06:53:19.184626Z","level":"info","event":" |-- job_title: string (nullable = true)","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-10T06:53:19.185321Z","level":"info","event":" |-- company: string (nullable = true)","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-10T06:53:19.185979Z","level":"info","event":" |-- job_location: string (nullable = true)","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-10T06:53:19.186738Z","level":"info","event":" |-- first_seen: string (nullable = true)","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-10T06:53:19.187380Z","level":"info","event":" |-- search_city: string (nullable = true)","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-10T06:53:19.187953Z","level":"info","event":" |-- search_country: string (nullable = true)","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-10T06:53:19.188544Z","level":"info","event":" |-- search_position: string (nullable = true)","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-10T06:53:19.189011Z","level":"info","event":" |-- job_level: string (nullable = true)","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-10T06:53:19.189503Z","level":"info","event":" |-- job_type: string (nullable = true)","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-10T06:53:19.190094Z","level":"info","event":"","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-10T06:53:22.333985Z","level":"info","event":"Dummy CSV written to: /opt/airflow/datasets/dummy_datasets/dummy_job_postings.csv","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-10T06:53:22.666572Z","level":"info","event":"root","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-10T06:53:22.667259Z","level":"info","event":" |-- job_link: string (nullable = true)","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-10T06:53:22.667793Z","level":"info","event":" |-- job_skills: string (nullable = true)","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-10T06:53:22.668416Z","level":"info","event":"","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-10T06:53:23.714313Z","level":"info","event":"Dummy CSV written to: /opt/airflow/datasets/dummy_datasets/dummy_job_skills.csv","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-10T06:53:24.473707Z","level":"info","event":"root","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-10T06:53:24.474634Z","level":"info","event":" |-- job_link: string (nullable = true)","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-10T06:53:24.475302Z","level":"info","event":" |-- job_summary: string (nullable = true)","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-10T06:53:24.476002Z","level":"info","event":"","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-10T06:53:25.669914Z","level":"info","event":"Dummy CSV written to: /opt/airflow/datasets/dummy_datasets/dummy_job_summary.csv","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-10T06:53:26.356773","level":"info","event":"Done. Returned value was: None","logger":"airflow.task.operators.airflow.providers.standard.operators.python.PythonOperator"}
+{"timestamp":"2025-09-10T06:53:26.750439Z","level":"error","event":"\r[Stage 1:>                                                        (0 + 12) / 12]\r\r[Stage 1:=========>                                               (2 + 10) / 12]\r\r[Stage 1:====================================================>    (11 + 1) / 12]\r\r                                                                                \r\r[Stage 4:>                                                          (0 + 1) / 1]\r\r                                                                                \r\r[Stage 5:====================================================>    (11 + 1) / 12]","chan":"stderr","logger":"task"}

@@ -1,0 +1,28 @@
+{"timestamp":"2025-09-09T19:37:40.938096","level":"info","event":"DAG bundles loaded: dags-folder","logger":"airflow.dag_processing.bundles.manager.DagBundlesManager"}
+{"timestamp":"2025-09-09T19:37:40.938869","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/linkedin_job.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-09-09T19:37:42.485569Z","level":"error","event":"Setting default log level to \"WARN\".","chan":"stderr","logger":"task"}
+{"timestamp":"2025-09-09T19:37:42.486379Z","level":"error","event":"To adjust logging level use sc.setLogLevel(newLevel). For SparkR, use setLogLevel(newLevel).","chan":"stderr","logger":"task"}
+{"timestamp":"2025-09-09T19:37:42.693136Z","level":"error","event":"25/09/09 19:37:42 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable","chan":"stderr","logger":"task"}
+{"timestamp":"2025-09-09T19:37:47.527183Z","level":"info","event":"12217","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-09T19:37:48.399157Z","level":"info","event":"12217","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-09T19:37:56.966499Z","level":"info","event":"12217","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-09T19:37:57.070315Z","level":"info","event":"root","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-09T19:37:57.071073Z","level":"info","event":" |-- job_link: string (nullable = true)","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-09T19:37:57.071904Z","level":"info","event":" |-- last_processed_time: timestamp (nullable = true)","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-09T19:37:57.072496Z","level":"info","event":" |-- last_status: string (nullable = true)","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-09T19:37:57.073006Z","level":"info","event":" |-- got_summary: string (nullable = true)","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-09T19:37:57.073503Z","level":"info","event":" |-- got_ner: string (nullable = true)","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-09T19:37:57.074127Z","level":"info","event":" |-- is_being_worked: string (nullable = true)","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-09T19:37:57.074785Z","level":"info","event":" |-- job_title: string (nullable = true)","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-09T19:37:57.075299Z","level":"info","event":" |-- company: string (nullable = true)","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-09T19:37:57.075824Z","level":"info","event":" |-- job_location: string (nullable = true)","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-09T19:37:57.076668Z","level":"info","event":" |-- first_seen: string (nullable = true)","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-09T19:37:57.077273Z","level":"info","event":" |-- search_city: string (nullable = true)","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-09T19:37:57.077908Z","level":"info","event":" |-- search_country: string (nullable = true)","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-09T19:37:57.078646Z","level":"info","event":" |-- search_position: string (nullable = true)","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-09T19:37:57.079204Z","level":"info","event":" |-- job_level: string (nullable = true)","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-09T19:37:57.079947Z","level":"info","event":" |-- job_type: string (nullable = true)","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-09T19:37:57.080517Z","level":"info","event":"","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-09T19:37:57.565391Z","level":"info","event":"12217","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-09T19:37:57.565607","level":"error","event":"Task failed with exception","logger":"task","error_detail":[{"exc_type":"NameError","exc_value":"name 'broadcast' is not defined","exc_notes":[],"syntax_error":null,"is_cause":false,"frames":[{"filename":"/home/airflow/.local/lib/python3.12/site-packages/airflow/sdk/execution_time/task_runner.py","lineno":825,"name":"run"},{"filename":"/home/airflow/.local/lib/python3.12/site-packages/airflow/sdk/execution_time/task_runner.py","lineno":1088,"name":"_execute_task"},{"filename":"/home/airflow/.local/lib/python3.12/site-packages/airflow/sdk/bases/operator.py","lineno":408,"name":"wrapper"},{"filename":"/home/airflow/.local/lib/python3.12/site-packages/airflow/providers/standard/operators/python.py","lineno":212,"name":"execute"},{"filename":"/home/airflow/.local/lib/python3.12/site-packages/airflow/providers/standard/operators/python.py","lineno":235,"name":"execute_callable"},{"filename":"/home/airflow/.local/lib/python3.12/site-packages/airflow/sdk/execution_time/callback_runner.py","lineno":81,"name":"run"},{"filename":"/opt/airflow/scripts/loading_historical_data.py","lineno":78,"name":"load_hist_data"}]}]}
+{"timestamp":"2025-09-09T19:37:58.013040Z","level":"error","event":"\r[Stage 0:>                                                          (0 + 2) / 2]\r\r[Stage 0:===========================================================(2 + 0) / 2]\r\r                                                                                \r\r[Stage 7:>                                                          (0 + 1) / 1]\r\r                                                                                \r\r[Stage 8:>                                                          (0 + 1) / 1]","chan":"stderr","logger":"task"}

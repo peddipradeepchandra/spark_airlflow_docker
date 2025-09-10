@@ -1,0 +1,4 @@
+{"timestamp":"2025-09-09T18:30:38.618260","level":"info","event":"DAG bundles loaded: dags-folder","logger":"airflow.dag_processing.bundles.manager.DagBundlesManager"}
+{"timestamp":"2025-09-09T18:30:38.619043","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/sample.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-09-09T18:30:39.184302","level":"info","event":"Done. Returned value was: None","logger":"airflow.task.operators.airflow.providers.standard.operators.python.PythonOperator"}
+{"timestamp":"2025-09-09T18:30:49.659568Z","level":"info","event":"Hello from Airflow Task!","chan":"stdout","logger":"task"}

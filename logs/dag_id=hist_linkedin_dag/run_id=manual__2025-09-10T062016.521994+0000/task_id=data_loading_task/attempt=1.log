@@ -1,0 +1,46 @@
+{"timestamp":"2025-09-10T06:20:18.018534","level":"info","event":"DAG bundles loaded: dags-folder","logger":"airflow.dag_processing.bundles.manager.DagBundlesManager"}
+{"timestamp":"2025-09-10T06:20:18.019025","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/hist_linkedin_job.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-09-10T06:20:19.490883Z","level":"error","event":"Setting default log level to \"WARN\".","chan":"stderr","logger":"task"}
+{"timestamp":"2025-09-10T06:20:19.491960Z","level":"error","event":"To adjust logging level use sc.setLogLevel(newLevel). For SparkR, use setLogLevel(newLevel).","chan":"stderr","logger":"task"}
+{"timestamp":"2025-09-10T06:20:19.701551Z","level":"error","event":"25/09/10 06:20:19 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable","chan":"stderr","logger":"task"}
+{"timestamp":"2025-09-10T06:20:26.102891Z","level":"info","event":"12217","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-10T06:20:26.431257Z","level":"info","event":"12217","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-10T06:20:34.008659Z","level":"info","event":"12217","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-10T06:20:34.157015Z","level":"info","event":"root","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-10T06:20:34.157690Z","level":"info","event":" |-- job_link: string (nullable = true)","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-10T06:20:34.158165Z","level":"info","event":" |-- last_processed_time: timestamp (nullable = true)","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-10T06:20:34.158582Z","level":"info","event":" |-- last_status: string (nullable = true)","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-10T06:20:34.159011Z","level":"info","event":" |-- got_summary: string (nullable = true)","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-10T06:20:34.159376Z","level":"info","event":" |-- got_ner: string (nullable = true)","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-10T06:20:34.159722Z","level":"info","event":" |-- is_being_worked: string (nullable = true)","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-10T06:20:34.160138Z","level":"info","event":" |-- job_title: string (nullable = true)","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-10T06:20:34.160520Z","level":"info","event":" |-- company: string (nullable = true)","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-10T06:20:34.160904Z","level":"info","event":" |-- job_location: string (nullable = true)","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-10T06:20:34.161270Z","level":"info","event":" |-- first_seen: string (nullable = true)","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-10T06:20:34.161803Z","level":"info","event":" |-- search_city: string (nullable = true)","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-10T06:20:34.162282Z","level":"info","event":" |-- search_country: string (nullable = true)","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-10T06:20:34.162757Z","level":"info","event":" |-- search_position: string (nullable = true)","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-10T06:20:34.163180Z","level":"info","event":" |-- job_level: string (nullable = true)","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-10T06:20:34.163728Z","level":"info","event":" |-- job_type: string (nullable = true)","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-10T06:20:34.164228Z","level":"info","event":"","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-10T06:20:34.720163Z","level":"info","event":"12217","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-10T06:20:41.741499Z","level":"error","event":"\r[Stage 0:>                                                          (0 + 2) / 2]\r\r                                                                                \r\r[Stage 7:>                                                          (0 + 1) / 1]\r\r                                                                                \r\r[Stage 8:>                                                          (0 + 1) / 1]\r\r                                                                                \r\r[Stage 14:>                                                         (0 + 2) / 2]\r\r[Stage 14:>   (0 + 2) / 2][Stage 15:>   (0 + 1) / 1][Stage 16:>   (0 + 1) / 1]\r\r[Stage 14:>                 (0 + 2) / 2][Stage 16:>                 (0 + 1) / 1]\r\r                                                                                \r\r[Stage 16:>                                                         (0 + 1) / 1]\r\r[Stage 19:>                                                       (0 + 12) / 12]\r25/09/10 06:20:41 WARN MemoryManager: Total allocation exceeds 95.00% (1,020,054,720 bytes) of heap memory","chan":"stderr","logger":"task"}
+{"timestamp":"2025-09-10T06:20:41.748351Z","level":"error","event":"Scaling row group sizes to 95.00% for 8 writers","chan":"stderr","logger":"task"}
+{"timestamp":"2025-09-10T06:20:41.750154Z","level":"error","event":"25/09/10 06:20:41 WARN MemoryManager: Total allocation exceeds 95.00% (1,020,054,720 bytes) of heap memory","chan":"stderr","logger":"task"}
+{"timestamp":"2025-09-10T06:20:41.750900Z","level":"error","event":"Scaling row group sizes to 84.44% for 9 writers","chan":"stderr","logger":"task"}
+{"timestamp":"2025-09-10T06:20:41.751529Z","level":"error","event":"25/09/10 06:20:41 WARN MemoryManager: Total allocation exceeds 95.00% (1,020,054,720 bytes) of heap memory","chan":"stderr","logger":"task"}
+{"timestamp":"2025-09-10T06:20:41.752077Z","level":"error","event":"Scaling row group sizes to 76.00% for 10 writers","chan":"stderr","logger":"task"}
+{"timestamp":"2025-09-10T06:20:41.756517Z","level":"error","event":"25/09/10 06:20:41 WARN MemoryManager: Total allocation exceeds 95.00% (1,020,054,720 bytes) of heap memory","chan":"stderr","logger":"task"}
+{"timestamp":"2025-09-10T06:20:41.761873Z","level":"error","event":"Scaling row group sizes to 69.09% for 11 writers","chan":"stderr","logger":"task"}
+{"timestamp":"2025-09-10T06:20:41.764142Z","level":"error","event":"25/09/10 06:20:41 WARN MemoryManager: Total allocation exceeds 95.00% (1,020,054,720 bytes) of heap memory","chan":"stderr","logger":"task"}
+{"timestamp":"2025-09-10T06:20:41.767128Z","level":"error","event":"Scaling row group sizes to 63.33% for 12 writers","chan":"stderr","logger":"task"}
+{"timestamp":"2025-09-10T06:20:43.047180Z","level":"error","event":"25/09/10 06:20:43 WARN MemoryManager: Total allocation exceeds 95.00% (1,020,054,720 bytes) of heap memory","chan":"stderr","logger":"task"}
+{"timestamp":"2025-09-10T06:20:43.052990Z","level":"error","event":"Scaling row group sizes to 69.09% for 11 writers","chan":"stderr","logger":"task"}
+{"timestamp":"2025-09-10T06:20:43.088288Z","level":"error","event":"25/09/10 06:20:43 WARN MemoryManager: Total allocation exceeds 95.00% (1,020,054,720 bytes) of heap memory","chan":"stderr","logger":"task"}
+{"timestamp":"2025-09-10T06:20:43.095439Z","level":"error","event":"Scaling row group sizes to 76.00% for 10 writers","chan":"stderr","logger":"task"}
+{"timestamp":"2025-09-10T06:20:43.104002Z","level":"error","event":"25/09/10 06:20:43 WARN MemoryManager: Total allocation exceeds 95.00% (1,020,054,720 bytes) of heap memory","chan":"stderr","logger":"task"}
+{"timestamp":"2025-09-10T06:20:43.115010Z","level":"error","event":"Scaling row group sizes to 84.44% for 9 writers","chan":"stderr","logger":"task"}
+{"timestamp":"2025-09-10T06:20:43.121066Z","level":"error","event":"25/09/10 06:20:43 WARN MemoryManager: Total allocation exceeds 95.00% (1,020,054,720 bytes) of heap memory","chan":"stderr","logger":"task"}
+{"timestamp":"2025-09-10T06:20:43.126022Z","level":"error","event":"Scaling row group sizes to 95.00% for 8 writers","chan":"stderr","logger":"task"}
+{"timestamp":"2025-09-10T06:20:45.306997","level":"info","event":"Done. Returned value was: None","logger":"airflow.task.operators.airflow.providers.standard.operators.python.PythonOperator"}
+{"timestamp":"2025-09-10T06:20:45.694258Z","level":"error","event":"","chan":"stderr","logger":"task"}
