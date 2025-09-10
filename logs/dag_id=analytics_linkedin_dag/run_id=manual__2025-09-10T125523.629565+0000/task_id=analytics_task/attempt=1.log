@@ -1,0 +1,45 @@
+{"timestamp":"2025-09-10T12:55:25.293793","level":"info","event":"DAG bundles loaded: dags-folder","logger":"airflow.dag_processing.bundles.manager.DagBundlesManager"}
+{"timestamp":"2025-09-10T12:55:25.294290","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/analytics_linkedin_dag.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2025-09-10T12:55:26.937657Z","level":"error","event":"Setting default log level to \"WARN\".","chan":"stderr","logger":"task"}
+{"timestamp":"2025-09-10T12:55:26.939106Z","level":"error","event":"To adjust logging level use sc.setLogLevel(newLevel). For SparkR, use setLogLevel(newLevel).","chan":"stderr","logger":"task"}
+{"timestamp":"2025-09-10T12:55:27.148524Z","level":"error","event":"25/09/10 12:55:27 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable","chan":"stderr","logger":"task"}
+{"timestamp":"2025-09-10T12:55:32.148548Z","level":"info","event":"Most in demand job titles:","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-10T12:55:36.210424Z","level":"info","event":"+--------------------+---------+","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-10T12:55:36.211282Z","level":"info","event":"|           job_title|job_count|","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-10T12:55:36.214561Z","level":"info","event":"+--------------------+---------+","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-10T12:55:36.215361Z","level":"info","event":"|Data Science Manager|       13|","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-10T12:55:36.216187Z","level":"info","event":"|Data Science Mana...|        9|","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-10T12:55:36.216997Z","level":"info","event":"|Senior Director, ...|        5|","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-10T12:55:36.218069Z","level":"info","event":"|Senior Manager, D...|        4|","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-10T12:55:36.219060Z","level":"info","event":"|Manager, Data Sci...|        3|","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-10T12:55:36.219996Z","level":"info","event":"|Assistant Profess...|        3|","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-10T12:55:36.220823Z","level":"info","event":"|Principal Associa...|        3|","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-10T12:55:36.221666Z","level":"info","event":"|Senior Manager, D...|        2|","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-10T12:55:36.222517Z","level":"info","event":"|Data Science Anal...|        2|","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-10T12:55:36.223294Z","level":"info","event":"|Sr Engineer - Dat...|        2|","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-10T12:55:36.224163Z","level":"info","event":"+--------------------+---------+","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-10T12:55:36.224952Z","level":"info","event":"","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-10T12:55:36.245155Z","level":"info","event":"Top recruiters for data science roles:","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-10T12:55:36.919800Z","level":"info","event":"+--------------------+---------+","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-10T12:55:36.920676Z","level":"info","event":"|             company|job_count|","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-10T12:55:36.921541Z","level":"info","event":"+--------------------+---------+","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-10T12:55:36.922398Z","level":"info","event":"|            Coinbase|       12|","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-10T12:55:36.923028Z","level":"info","event":"|         Capital One|       11|","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-10T12:55:36.923776Z","level":"info","event":"|              Pfizer|        6|","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-10T12:55:36.924580Z","level":"info","event":"|Discover Financia...|        4|","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-10T12:55:36.925521Z","level":"info","event":"|Washington Univer...|        3|","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-10T12:55:36.926733Z","level":"info","event":"+--------------------+---------+","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-10T12:55:36.927660Z","level":"info","event":"","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-10T12:55:36.945500Z","level":"info","event":"Hot zones for data science roles:","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-10T12:55:38.132411Z","level":"info","event":"+--------------------+---------+","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-10T12:55:38.153211Z","level":"info","event":"|        job_location|job_count|","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-10T12:55:38.156780Z","level":"info","event":"+--------------------+---------+","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-10T12:55:38.165169Z","level":"info","event":"|London, England, ...|       12|","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-10T12:55:38.169419Z","level":"info","event":"|   San Francisco, CA|       10|","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-10T12:55:38.176568Z","level":"info","event":"|          Boston, MA|        6|","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-10T12:55:38.179839Z","level":"info","event":"|        New York, NY|        6|","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-10T12:55:38.180694Z","level":"info","event":"|          McLean, VA|        5|","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-10T12:55:38.181344Z","level":"info","event":"+--------------------+---------+","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-10T12:55:38.182120Z","level":"info","event":"","chan":"stdout","logger":"task"}
+{"timestamp":"2025-09-10T12:55:38.132844","level":"error","event":"Task failed with exception","logger":"task","error_detail":[{"exc_type":"NameError","exc_value":"name 'explode' is not defined","exc_notes":[],"syntax_error":null,"is_cause":false,"frames":[{"filename":"/home/airflow/.local/lib/python3.12/site-packages/airflow/sdk/execution_time/task_runner.py","lineno":825,"name":"run"},{"filename":"/home/airflow/.local/lib/python3.12/site-packages/airflow/sdk/execution_time/task_runner.py","lineno":1088,"name":"_execute_task"},{"filename":"/home/airflow/.local/lib/python3.12/site-packages/airflow/sdk/bases/operator.py","lineno":408,"name":"wrapper"},{"filename":"/home/airflow/.local/lib/python3.12/site-packages/airflow/providers/standard/operators/python.py","lineno":212,"name":"execute"},{"filename":"/home/airflow/.local/lib/python3.12/site-packages/airflow/providers/standard/operators/python.py","lineno":235,"name":"execute_callable"},{"filename":"/home/airflow/.local/lib/python3.12/site-packages/airflow/sdk/execution_time/callback_runner.py","lineno":81,"name":"run"},{"filename":"/opt/airflow/scripts/job_analytics.py","lineno":48,"name":"run_analytics"}]}]}
+{"timestamp":"2025-09-10T12:55:38.842406Z","level":"error","event":"\r[Stage 0:>                                                          (0 + 1) / 1]\r\r                                                                                \r\r[Stage 1:>                                                        (0 + 12) / 12]\r\r                                                                                \r\r[Stage 7:>                                                        (0 + 12) / 12]","chan":"stderr","logger":"task"}
